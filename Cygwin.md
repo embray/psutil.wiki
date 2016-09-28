@@ -4,7 +4,7 @@ Just creating a place to jot down some notes on supporting psutil on Cygwin.
 I minimal cygwin installation that seems to be enough to build psutil and run the tests
 on Python 2 can be reproduced by setting up Cygwin with:
 
-    > setup-x86_64.exe -qnNdO -R C:\cygwin64 -s http://cygwin.mirror.constant.com -P make -P gcc-core -P python -P git -P wget -P curl
+    > setup-x86_64.exe -qnNdO -R C:\cygwin64 -s http://cygwin.mirror.constant.com -P make -P gcc-core -P python -P git -P wget
 
 There isn't a cygports package for pip, so install it with
 
